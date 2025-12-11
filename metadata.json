@@ -1,0 +1,7 @@
+{
+  "name": "Botanica AI - Gardening Assistant",
+  "description": "Een intelligente tuinierhulp die planten identificeert van foto's, gezondheidsproblemen detecteert en verzorgingstips geeft in het Nederlands met behulp van Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
